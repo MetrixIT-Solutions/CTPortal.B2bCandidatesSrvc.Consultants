@@ -1,0 +1,25 @@
+{
+    "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by SkillworksIT <contact@skillworksit.com>, Aug 2024",
+    "mongoDBConnection": "mongodb://localhost:8127/ctpsw_b2b_end_users",
+
+    "senderMail": "skillworksit@gmail.com",
+    "senderMailPswd": "nvkldrtevztbkvyv",
+    "smtp": "smtp.gmail.com",
+    "smtpPort": 465,
+    "from": "NoReply<skillworksit@gmail.com>",
+    "jwtSecretKey": "2Pa6ter$!&8J*$D-kv^N@Ctp|Prod",
+    "criptoTokenKey": "Akv12B2B#!&J*$D@^N|AK17@Ctp|Prod",
+    "dbSecretKey": "KvDB@K17!&*$D@^N|B2b#A22CTP|Prod",
+
+    "ssnApi": "https://ctb2blvapi.skillworksit.com/oauth/ctpb2b/v1/users/auth-user/session",
+    "roleApi": "https://ctb2blvapi.skillworksit.com/usroles/ctpb2b/v1/rolesaccess/role-user",
+
+    "submitDataApi": "https://ctb2blvapi.skillworksit.com/submsns/ctpb2b/v1/eusr/submissions/eusr/view/",
+    "intrvwDataApi": "https://ctb2blvapi.skillworksit.com/intrvws/ctpb2b/v1/eusr/interview/eusr/view/",
+    "consltIvtDelApi": "https://ctb2blvapi.skillworksit.com/euinvts/ctpb2b/v1/eusr/invitations/approve/delete/",
+    "getSmtpDetailsApi": "https://ctb2blvapi.skillworksit.com/orgs/ctpb2b/v1/entities/get/smtp/details",
+    "b2bLeadTempCklCreateApi": "https://ctb2blvapi.skillworksit.com/orgtemps/ctpb2b/v1/flwup/temp/check/list/create",
+    "b2bInvStatusUpdateApi": "https://ctb2blvapi.skillworksit.com/euinvts/ctpb2b/v1/eusr/invitations/status/update/",
+
+    "apiHost": "https://ctb2blvapi.skillworksit.com/euusrs/"
+}

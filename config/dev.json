@@ -1,0 +1,25 @@
+{
+    "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by SkillworksIT <contact@skillworksit.com>, Aug 2024",
+    "mongoDBConnection": "mongodb://localhost:27017/ctp_b2b_end_users",
+
+    "senderMail": "skillworksit@gmail.com",
+    "senderMailPswd": "nvkldrtevztbkvyv",
+    "smtp": "smtp.gmail.com",
+    "smtpPort": 465,
+    "from": "NoReply<skillworksit@gmail.com>",
+    "jwtSecretKey": "CTP!&J*$D@-kv^NPa6ter$|Dev",
+    "criptoTokenKey": "AK17!&J*$D@^N|Ctp@B2b#Apkv22|Dev",
+    "dbSecretKey": "CtpDB@AK17!&*$D@^N|B2B#A22kv|Dev",
+
+    "ssnApi": "http://localhost:3401/ctpb2b/v1/users/auth-user/session",
+    "roleApi": "http://localhost:3403/ctpb2b/v1/rolesaccess/role-user",
+
+    "submitDataApi": "http://localhost:3421/ctpb2b/v1/eusr/submissions/eusr/view/",
+    "intrvwDataApi": "http://localhost:3422/ctpb2b/v1/eusr/interview/eusr/view/",
+    "consltIvtDelApi": "http://localhost:3412/ctpb2b/v1/eusr/invitations/approve/delete/",
+    "getSmtpDetailsApi": "http://localhost:3404/ctpb2b/v1/entities/get/smtp/details",
+    "b2bLeadTempCklCreateApi": "http://localhost:3406/ctpb2b/v1/flwup/temp/check/list/create",
+    "b2bInvStatusUpdateApi": "http://localhost:3412/ctpb2b/v1/eusr/invitations/status/update/",
+
+    "apiHost": "http://localhost:3411/"
+}

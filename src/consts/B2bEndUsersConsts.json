@@ -1,0 +1,40 @@
+{
+  "appName": "CT(Candidates Tracking) Portal Partners - B2B End Users / Candidates / Applicants API Service",
+  "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by SkillworksIT <contact@skillworksit.com>, Aug 2024",
+
+  "uType": "B2B User",
+  "ssnData":{
+    "active": "Active",
+    "expire": "Expired",
+    "at": "Web App"
+  },
+  "atStr": "abcdefghijklmNOPQRSTUVWXYZABCDEFGHIJKLMnopqrstuvwxyz",
+  "cCode": "IND",
+  "sCode": "TS",
+  "gUser": "Consultant",
+  "mpType": "Email",
+  "errMsgs": {
+    "invFld": "Invitation failed",
+    "invSucs": "Invitation sent successfully",
+    "reInvMsg": "Already invitation sent to this mail. Still you want send, click on Re-Invite"
+  },
+  "type": "Invitation",
+  "openStatus": "Open",
+  "aprvdSts": "Approved",
+  "uniq": {
+    "emlErr": "Account already exists with this email",
+    "uidErr": "Account already exists with this User ID"
+  },
+  "utApp": "App",
+  "utech": "Tech",
+  "utm": "Management",
+  "sa": "Super Admin",
+  "inAstatus": "Inactive",
+  "cdmn": {
+    "swit": "https://ctportal.skillworksit.com/#/",
+    "metrix": "https://ctportal.metrixit.com/#/",
+    "teksolve": "https://ctportal.teksolveit.com/#/",
+    "epicit": "https://ctportal.epicitsol.com/#/"
+  },
+  "types": ["i94", "Visa", "Passport", "WrkAuth", "USid", "SSN"]
+}
